@@ -96,7 +96,3 @@ Lodgelock is currently in development and requires local setup to test (a MetaMa
 I built Lodgelock because I was tired of choosing between security and usability. If you're in the same boat: caring about security but finding hardware wallets too cumbersome for daily use, maybe you'll also find it useful.
 
 The future of wallet security doesn't have to mean carrying extra hardware or accepting desktop key exposure. Sometimes the best solution is the one you'll actually use.
-
----
-
-*Lodgelock is developed by Robert, co-founder of Skylock and Co-Lead at SEAL on the Safe Harbor initiative. All code is open source under GPL-3.0 license.*
