@@ -1,3 +1,3 @@
-- [Home](./Home.md)
-- [Blog](./Blog.md)
-    - [Announcement](./Blog-Announcement.md)
+- [Home](https://github.com/Robert-MacWha/lodgelock-snap/wiki)
+- [Blog](https://github.com/Robert-MacWha/lodgelock-snap/wiki/Blog)
+    - [Announcement](https://github.com/Robert-MacWha/lodgelock-snap/wiki/Blog-Announcement)
