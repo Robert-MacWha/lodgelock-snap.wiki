@@ -1,1 +1,1 @@
-Lodgelock is developed by Robert, co-founder of Skylock and Co-Lead at SEAL on the Safe Harbor initiative. All code is open source under GPL-3.0 license.
+Lodgelock is developed by Robert, co-founder of Skylock and co-lead at SEAL on the [Safe Harbor initiative](https://safeharbor.securityalliance.org/). All code is open source under GPL-3.0 license.

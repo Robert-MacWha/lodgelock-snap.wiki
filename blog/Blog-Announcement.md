@@ -1,4 +1,4 @@
-# Keep Your Crypto Keys Off Your Desktop: Introducing Lodgelock
+# Keep Your Keys Off Your Desktop: Introducing Lodgelock
 
 You use a hot wallet, right? Keep a few tokens on your desktop, in metamask or phantom. It’s convenient: a few clicks and you’re signing transactions. Pulling out a hardware wallet every time feels like too much effort. I know the feeling - I have a hardware wallet, but it mostly sits unused.
 
@@ -14,7 +14,11 @@ Mobile devices are harder targets. Apps run in sandboxes, access to sensitive da
 
 ## How Lodgelock Works
 
-## Architecture Overview
+### Demo Video
+
+https://github.com/user-attachments/assets/0bc44820-ecd2-4c23-88c3-a36e176138f6
+
+### Architecture Overview
 
 ```mermaid
 sequenceDiagram
@@ -43,7 +47,7 @@ When you need to sign a transaction:
 
 It’s about 30 seconds slower than a normal hot wallet, but keeps your keys off your computer entirely.
 
-## Not a Hardware Wallet Replacement
+### Not a Hardware Wallet Replacement
 
 Let me be clear: if you're already using a Hardware wallet consistently, keep doing that. They're the gold standard.
 
