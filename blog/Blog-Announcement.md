@@ -2,9 +2,9 @@
 
 You use a hot wallet, right? Keep a few tokens on your desktop, in metamask or phantom. It’s convenient: a few clicks and you’re signing transactions. Pulling out a hardware wallet every time feels like too much effort. I know the feeling - I have a hardware wallet, but it mostly sits unused.
 
-The problem is: convenience comes at a cost. In 2024, SEAL911 handled over 1,400 security incidents with private key theft ranking as the #2 most common attack. Almost every case involved desktop wallets, where private keys sit in browser memory. Convenient for users and, unfortunately, convenient for attackers.
+The problem is: convenience comes at a cost. In 2024, SEAL911 handled over 1,400 security incidents with private key theft ranking as the #2 most common attack. Almost every case involved desktop wallets, where private keys sit in browser memory. Good for users and, unfortunately, good for attackers.
 
-So I built something I'd actually use: **Lodgelock**, a MetaMask Snap that keeps your private keys on your phone while letting you use MetaMask as normal.
+So I built something I'd actually use: Lodgelock, a MetaMask Snap that keeps your private keys on your phone while letting you use MetaMask as normal. It's been my primary keystore for about a month now helping me build, trade, and interact with crypto more securely.
 
 ## The Desktop Hot Wallet Problem
 
@@ -57,8 +57,8 @@ Only 2.5% of crypto users actually use hardware wallets, often because of cost o
 
 ## Design Principles
 
-I didn't set out to make Lodgelock, just to find a solution. But after looking at the other apps available, I realized none of them met my needs. I don't want a fancy MPC program, or something that relies on a third party if I ever want to recover my account. I wanted something simple and portable, entirely under my control:
-- **Standard Seed Phrases**: No proprietary recovery schemes or MPC complexity. Lodgelock generates a standard 12-word seed phrase that works with any wallet. Want to switch later? Just import your seed phrase elsewhere.
+I didn't set out to make Lodgelock, just to find a solution. But after looking at the other apps, I realized none of them met my needs. I don't want a fancy MPC program, or something that relies on a third party if I ever want to recover my account. I wanted something simple, portable, and entirely under my control:
+- **Standard Seed Phrases**: No proprietary recovery schemes or MPC complexity. Lodgelock generates a standard 12-word seed phrase that works with any wallet. Want to switch? Just export your seed phrase.
 - **Biometric Requirements**: Every operation touching private keys requires biometric approval. No session-based authentication that persists after unlock. If you're not there, I'm not signing.
 - **Encrypted Communication**: The Snap and mobile app establish a shared secret during QR code pairing. All messages are encrypted to prevent man-in-the-middle attacks or snooping by yours truly.
 - **Multiple Device Support**: One mobile app can pair with multiple desktop clients. Different computers, different wallet instances, all talking to the same keystore.
